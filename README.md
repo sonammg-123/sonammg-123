@@ -28,3 +28,15 @@
 <a href="https://github.com/sonammg-123">GitHub</a>
 
 <sub>Mixtape · tracks are my repos, plays are stars · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sonammg-123">GitSkins</a></sub>
+
+---
+
+## 🚇 Play Metro Dash
+
+A browser-based arcade game with keyboard and touch controls.
+
+<p align="center">
+  <a href="https://metro-dash-5209.ai.studio/">
+    <img src="https://img.shields.io/badge/PLAY%20METRO%20DASH-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Metro Dash" />
+  </a>
+</p>
