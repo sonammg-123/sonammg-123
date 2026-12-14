@@ -1,113 +1,114 @@
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/wordmark?username=sonammg-123&theme=aurora&label=Sonam%20Gupta" width="100%" alt="3D ASCII wordmark for Sonam Gupta" />
+</p>
 
-# Hey 👋, I'm Joey Tribbiani
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=sonammg-123&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=sonammg-123&theme=aurora&mode=dark" width="100%" alt="Animated GitHub profile hero for Sonam Gupta" />
+  </picture>
+</p>
 
-### Curious Mind · Creative Builder · Constant Learner
+<p align="center">
+  <a href="https://www.gitskins.com/readme-generator"><b>Build a profile like this</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.gitskins.com/readme-studio-tutorial">Watch the tutorial</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sonam-gupta-a9102b2b8">Connect on LinkedIn</a>
+</p>
 
-*Exploring ideas, building things, and learning by making them real.*
+<br />
 
-<img src="./joey-workstation.svg" width="100%" alt="A neon-lit developer workstation at night, with multiple coding monitors and a city skyline outside" />
+## About Me
 
-<br/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/portrait?username=sonammg-123&theme=aurora" width="100%" alt="Animated ASCII portrait for Sonam Gupta" />
+</p>
 
-<a href="https://github.com/sonammg-123">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://linkedin.com/in/sonam-gupta-a9102b2b8">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://metro-dash-5209.ai.studio/">
-  <img src="https://img.shields.io/badge/PLAY%20METRO%20DASH-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Metro Dash" />
-</a>
-
-</div>
-
----
-
-## 📌 About Me
-
-✨ A curious-minded builder who enjoys exploring how things work and turning ideas into something real.
+I'm a curious-minded builder who enjoys exploring how things work and turning ideas into real projects.
 
 - 💻 Building applications and experimenting with new technologies.
 - 🤖 Exploring AI, multi-agent systems, and backend development.
 - 🎮 Creating interactive browser games and creative side projects.
 - 🧠 Learning through hands-on projects, experimentation, and problem-solving.
 
----
+<br />
 
-## 🧰 Tech Stack
+## GitHub Stats & Contributions
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=sonammg-123&theme=aurora" width="100%" alt="GitHub stats and contribution activity for Sonam Gupta" />
+</p>
 
-**Languages & Frameworks**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=sonammg-123&theme=aurora" width="100%" alt="Programming language and technology stack from Sonam Gupta's GitHub repositories" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,js,react,html,css" alt="Java, Spring, Python, JavaScript, React, HTML and CSS" />
+<br />
 
-<br/><br/>
+## Contribution Games
 
-**Databases & Tools**
+The visuals below are generated from **your GitHub contribution activity**.
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,aws,git,github,vscode" alt="PostgreSQL, MongoDB, Redis, Firebase, AWS, Git, GitHub and VS Code" />
+### Jet
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=jet" width="100%" alt="Sonam Gupta's contribution graph in Jet mode" />
+</p>
 
----
+### Snake
 
-## 🏆 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=snake" width="100%" alt="Sonam Gupta's contribution graph in Snake mode" />
+</p>
 
-<div align="center">
+### Eraser
 
-<img src="https://github-profile-trophy.vercel.app/?username=sonammg-123&theme=onestar&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub profile trophies" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=erased" width="100%" alt="Sonam Gupta's contribution graph in Eraser mode" />
+</p>
 
-<br/><br/>
+<br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=sonammg-123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=38D9FF" width="49%" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com?user=sonammg-123&theme=tokyonight&hide_border=true&background=0D1117" width="49%" alt="GitHub contribution streak" />
+## Chess Replay
 
-<br/><br/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/chess?username=sonammg-123&theme=aurora" width="100%" alt="Animated chess replay on Sonam Gupta's GitHub profile" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonammg-123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF" width="49%" alt="Most used programming languages" />
+<br />
 
-</div>
+## What I Build
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=sonammg-123&theme=aurora&items=Full%20stack%20projects::Building%20applications%20from%20idea%20to%20deployment|AI%20experiments::Exploring%20multi-agent%20workflows%20with%20JoeyGPT|Interactive%20games::Creating%20browser-based%20games%20like%20Metro%20Dash" width="100%" alt="Highlights of Sonam Gupta's full-stack projects, AI experiments, and interactive games" />
+</p>
 
-## 🚀 Featured Projects
+<br />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Featured Projects
 
 ### 🚇 Metro Dash
 
 A browser-based arcade game with keyboard and touch controls.
 
-**Try it live:**
-
-[🎮 Play Metro Dash](https://metro-dash-5209.ai.studio/)
-
-</td>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://metro-dash-5209.ai.studio/">
+    <img src="https://img.shields.io/badge/PLAY%20METRO%20DASH-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Metro Dash" />
+  </a>
+</p>
 
 ### 🤖 JoeyGPT
 
-An AI-powered multi-agent workspace built to bring conversations, research, and creative tools together.
+An AI-powered multi-agent workspace bringing conversations, research, and creative tools together.
 
-[✨ Explore JoeyGPT](https://joeygpt.netlify.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[Explore the repository](https://github.com/sonammg-123/JoeyGPT) · [Try the live app](https://joeygpt.netlify.app/)
 
 ### 💰 Money Manager
 
 A personal finance application for managing expenses and tracking transactions.
 
-[Source Code](https://github.com/sonammg-123/money-manager) · [Live App](https://moneymanager1995.netlify.app/)
-
-</td>
-<td width="50%" valign="top">
+[Source code](https://github.com/sonammg-123/money-manager) · [Live application](https://moneymanager1995.netlify.app/)
 
 ### 🧩 Codegeist Project
 
@@ -115,25 +116,28 @@ An Atlassian Forge and Rovo project exploring AI-assisted Jira risk analysis.
 
 [Explore the repository](https://github.com/sonammg-123/Hackathorn_devpost_Altassian)
 
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=sonammg-123&theme=aurora" width="100%" alt="Animated project showcase generated from Sonam Gupta's GitHub repositories" />
+</p>
 
----
+<br />
 
-## 🌱 Currently Exploring
+## Profile System Scan
 
-- Building useful full-stack applications.
-- Improving Java, SQL, and backend development.
-- Experimenting with AI-powered products and agent workflows.
-- Turning creative ideas into interactive projects.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/system-scan?username=sonammg-123&theme=aurora" width="100%" alt="Animated ASCII system scan for Sonam Gupta's GitHub profile" />
+</p>
 
----
+<br />
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/sonammg-123">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sonam-gupta-a9102b2b8">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://metro-dash-5209.ai.studio/">Play Metro Dash</a>
+</p>
 
-### Thanks for stopping by! ✨
-
-*Stay curious. Keep building. Never stop exploring.*
-
-</div>
+<p align="center">
+  <sub>Stay curious. Keep building. Never stop exploring. ✨</sub>
+</p>
