@@ -1,143 +1,115 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/wordmark?username=sonammg-123&theme=aurora&label=Sonam%20Gupta" width="100%" alt="3D ASCII wordmark for Sonam Gupta" />
-</p>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · sonammg-123</sub></p>
+<h1>Joey Tribbiani</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>I am just curious potato</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Mumbai</sub></p>
+<p><a href="https://github.com/sonammg-123">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/226038950?u=a5b9af1efbb41c69367b496edf0c36088b52026e&amp;v=4" width="180" alt="Joey Tribbiani GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · HTML · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>22 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>364 contributions · 63 active days</p></td>
+</tr>
+</table>
+
+<p><sub>I am just curious potato</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>22</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>364</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=sonammg-123&theme=aurora&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=sonammg-123&theme=aurora&mode=dark" width="100%" alt="Animated GitHub profile hero for Sonam Gupta" />
-  </picture>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sonammg-123"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Joey Tribbiani GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&repos=sonammg-123%2FHackathorn_devpost_Altassian%2Csonammg-123%2Fsonammg-123%2Csonammg-123%2Fnew-coding-problems-repo%2Csonammg-123%2Fnew-coding-solution-repo&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&repos=sonammg-123%2FHackathorn_devpost_Altassian%2Csonammg-123%2Fsonammg-123%2Csonammg-123%2Fnew-coding-problems-repo%2Csonammg-123%2Fnew-coding-solution-repo&v=recruiter-projects-1&mode=dark" width="100%" alt="Joey Tribbiani selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/sonammg-123/Hackathorn_devpost_Altassian">Hackathorn_devpost_Altassian</a></h3>
+<p>hackathon project</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/sonammg-123/Hackathorn_devpost_Altassian">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/sonammg-123/sonammg-123">sonammg-123</a></h3><p>My personal developer portfolio</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sonammg-123/new-coding-problems-repo">new-coding-problems-repo</a></h3><p>the problems</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sonammg-123/new-coding-solution-repo">new-coding-solution-repo</a></h3><p>Solution for everything i practice on a regular basis</p><p><sub>Java · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <a href="https://www.gitskins.com/readme-generator"><b>Build a profile like this</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gitskins.com/readme-studio-tutorial">Watch the tutorial</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/sonam-gupta-a9102b2b8">Connect on LinkedIn</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Joey Tribbiani technology stack" />
+</picture>
 </p>
 
-<br />
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>86% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-## About Me
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/portrait?username=sonammg-123&theme=aurora" width="100%" alt="Animated ASCII portrait for Sonam Gupta" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226038950%3Fu%3Da5b9af1efbb41c69367b496edf0c36088b52026e%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Joey Tribbiani contribution activity" />
+</picture>
 </p>
 
-I'm a curious-minded builder who enjoys exploring how things work and turning ideas into real projects.
+<hr />
 
-- 💻 Building applications and experimenting with new technologies.
-- 🤖 Exploring AI, multi-agent systems, and backend development.
-- 🎮 Creating interactive browser games and creative side projects.
-- 🧠 Learning through hands-on projects, experimentation, and problem-solving.
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/sonammg-123">GitHub</a></td>
+</tr>
+</table>
 
-<br />
-
-## GitHub Stats & Contributions
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sonammg-123&theme=aurora" width="100%" alt="GitHub stats and contribution activity for Sonam Gupta" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sonammg-123&theme=aurora" width="100%" alt="Programming language and technology stack from Sonam Gupta's GitHub repositories" />
-</p>
-
-<br />
-
-## Contribution Games
-
-The visuals below are generated from **your GitHub contribution activity**.
-
-### Jet
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=jet" width="100%" alt="Sonam Gupta's contribution graph in Jet mode" />
-</p>
-
-### Snake
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=snake" width="100%" alt="Sonam Gupta's contribution graph in Snake mode" />
-</p>
-
-### Eraser
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sonammg-123&theme=aurora&style=erased" width="100%" alt="Sonam Gupta's contribution graph in Eraser mode" />
-</p>
-
-<br />
-
-## Chess Replay
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/chess?username=sonammg-123&theme=aurora" width="100%" alt="Animated chess replay on Sonam Gupta's GitHub profile" />
-</p>
-
-<br />
-
-## What I Build
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=sonammg-123&theme=aurora&items=Full%20stack%20projects::Building%20applications%20from%20idea%20to%20deployment|AI%20experiments::Exploring%20multi-agent%20workflows%20with%20JoeyGPT|Interactive%20games::Creating%20browser-based%20games%20like%20Metro%20Dash" width="100%" alt="Highlights of Sonam Gupta's full-stack projects, AI experiments, and interactive games" />
-</p>
-
-<br />
-
-## Featured Projects
-
-### 🚇 Metro Dash
-
-A browser-based arcade game with keyboard and touch controls.
-
-<p align="center">
-  <a href="https://metro-dash-5209.ai.studio/">
-    <img src="https://img.shields.io/badge/PLAY%20METRO%20DASH-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play Metro Dash" />
-  </a>
-</p>
-
-### 🤖 JoeyGPT
-
-An AI-powered multi-agent workspace bringing conversations, research, and creative tools together.
-
-[Explore the repository](https://github.com/sonammg-123/JoeyGPT) · [Try the live app](https://joeygpt.netlify.app/)
-
-### 💰 Money Manager
-
-A personal finance application for managing expenses and tracking transactions.
-
-[Source code](https://github.com/sonammg-123/money-manager) · [Live application](https://moneymanager1995.netlify.app/)
-
-### 🧩 Codegeist Project
-
-An Atlassian Forge and Rovo project exploring AI-assisted Jira risk analysis.
-
-[Explore the repository](https://github.com/sonammg-123/Hackathorn_devpost_Altassian)
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=sonammg-123&theme=aurora" width="100%" alt="Animated project showcase generated from Sonam Gupta's GitHub repositories" />
-</p>
-
-<br />
-
-## Profile System Scan
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/system-scan?username=sonammg-123&theme=aurora" width="100%" alt="Animated ASCII system scan for Sonam Gupta's GitHub profile" />
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/sonammg-123">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/sonam-gupta-a9102b2b8">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://metro-dash-5209.ai.studio/">Play Metro Dash</a>
-</p>
-
-<p align="center">
-  <sub>Stay curious. Keep building. Never stop exploring. ✨</sub>
-</p>
+<p align="center"><sub>Joey Tribbiani · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sonammg-123">GitSkins</a></sub></p>
